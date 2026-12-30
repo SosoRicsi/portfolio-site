@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Jarkó Richárd monogram">
+  <rect width="64" height="64" rx="32" fill="#f1e7d6" />
+  <circle cx="32" cy="32" r="28" fill="none" stroke="#241a11" stroke-width="2.5" />
+  <circle cx="32" cy="32" r="22.5" fill="none" stroke="#241a11" stroke-width="1" opacity="0.4" />
+  <text x="31" y="40.5" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="24" font-weight="600" fill="#241a11">JR</text>
+  <circle cx="45.5" cy="19.5" r="2.6" fill="#a5502a" />
+</svg>
